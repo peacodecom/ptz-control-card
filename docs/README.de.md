@@ -190,3 +190,9 @@ von noch ausstehenden Hardware- und Installationstests.
 
 Copyright © 2026 Norman Bauer. Veröffentlicht von peacode.
 Details zur Marke: [AUTHORS.md](../AUTHORS.md).
+
+## KI-Unterstützung
+
+Bei Entwurf, Implementierung, Tests und Dokumentation kamen teilweise
+generative KI-Werkzeuge zum Einsatz. Der Maintainer bleibt für Prüfung, Tests
+und Veröffentlichungen verantwortlich.

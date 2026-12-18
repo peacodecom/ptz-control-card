@@ -202,3 +202,9 @@ Assistant version, browser and a minimal, sanitized configuration.
 
 Copyright © 2026 Norman Bauer. Published by peacode.
 See [AUTHORS.md](AUTHORS.md) for ownership and trademark information.
+
+## AI-assisted development
+
+Generative AI tools assisted with parts of the design, implementation, tests,
+and documentation. The maintainer remains responsible for review, testing, and
+releases.
